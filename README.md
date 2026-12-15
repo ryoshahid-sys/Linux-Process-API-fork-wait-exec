@@ -112,7 +112,7 @@ int main() {
 
 
 
-## OUTPUT
+##OUTPUT
 <img width="662" height="486" alt="image" src="https://github.com/user-attachments/assets/5b029586-c926-4ef9-90dd-d8b1466d9081" />
 
 
