@@ -56,7 +56,7 @@ int main() {
 
 
 
-## OUTPUT
+##OUTPUT
 <img width="616" height="381" alt="image" src="https://github.com/user-attachments/assets/3cb29f8c-e5c1-4352-b4bd-3e9d1d972046" />
 ## C Program to execute Linux system commands using Linux API system calls exec() , exit() , wait() family
 ```
